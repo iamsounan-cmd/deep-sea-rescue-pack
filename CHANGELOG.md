@@ -1,6 +1,16 @@
-# Changelog
-
-## 1.0.0
-
-### Added
-- First version of the pack: 4 images and 3 sounds
+# Changelog 
+ 
+- Rename Registers.xlsx (2026-12-31) [17ffa33]
+- Remove api key (2026-12-31) [8b42c3f]
+- Update access-list.csv (2026-12-31) [7985aa0]
+- fix: replace unlicensed file (2026-12-31) [f98a1d5]
+- fix: replace unlicensed file (2026-12-31) [45037f7]
+- fix: replace unlicensed file (2026-12-31) [c9f5847]
+- Create 03may2020-tobefree.mp3 (2026-12-31) [f88e710]
+- docs: add asset credits (2026-12-31) [fad4c7f]
+- Update_Registers.xlsx (2026-12-31) [2246d93]
+- docs: add asset credits (2026-12-31) [f31d31a]
+- Update_Registers.xlsx (2026-12-31) [216e25e]
+- Create CREDITS.md (2026-12-31) [ccbcc11]
+- Create Registers.xlsx (2026-12-31) [527d076]
+- Initial commit (2026-12-31) [d2acb27]
